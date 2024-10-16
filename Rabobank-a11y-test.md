@@ -10,6 +10,8 @@ Ook zijn de buttons heel erg klein en moeilijk te gebruiken voor mensen die bijv
 
 Wat wel goed ging is dat de images alt's hebben, heeft een goeie titel en de linkjes hebben een goede benaming. De lists hebben een ul, ol etc.. en geen een element heeft een tabindex hoger dan 0
 
+De pagina heeft ook een correcte lang element
+
 ## Handmatig
 
 Ik kon makkelijk door de website heen tabben. Bovenaan is zelfs een quick menu gemaakt. Om direct naar inhoud te gaan of direct naar de footer. Dit zie je niet als je de pagina laad en is dus speciaal voor doven gemaakt. De images hebben ook een correcte alt die precies zegt wat er staat. 
