@@ -6,6 +6,8 @@ Rabobank resultaten:
 
 Uit de test blijkt dat de rabobank niet helemaal op orde is. De buttons hebben een class "button" en zijn dus voor mensen die de reader gebruiken, niet te gebruiken. 
 
+Ook zijn de buttons heel erg klein en moeilijk te gebruiken voor mensen die bijvoorbeeld een gebroken arm hebben.
+
 Wat wel goed ging is dat de images alt's hebben, heeft een goeie titel en de linkjes hebben een goede benaming. De lists hebben een ul, ol etc.. en geen een element heeft een tabindex hoger dan 0
 
 ## Handmatig
