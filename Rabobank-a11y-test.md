@@ -10,7 +10,7 @@ Ook zijn de buttons heel erg klein en moeilijk te gebruiken voor mensen die bijv
 
 Wat wel goed ging is dat de images alt's hebben, heeft een goeie titel en de linkjes hebben een goede benaming. De lists hebben een ul, ol etc.. en geen een element heeft een tabindex hoger dan 0
 
-De pagina heeft ook een correcte lang element
+De pagina heeft ook een correcte lang element en titles
 
 ## Handmatig
 
